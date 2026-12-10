@@ -1,2 +1,2 @@
 # NextGPT-MCP
-NextGPT mcp server collection
+NextGPT MCP Server collection
